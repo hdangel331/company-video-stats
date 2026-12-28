@@ -4,7 +4,7 @@
 
 以后每上传一条同步更新本表。
 
-已确认：抖音 901 · 小红书 17 · 视频号 13 · YouTube 158 · Bilibili 10 · X 7 · 雪球 6
+已确认：抖音 901 · 小红书 18 · 视频号 13 · YouTube 158 · Bilibili 11 · X 8 · 雪球 7
 
 | 公司 | 抖音 | 小红书 | 视频号 | YouTube | Bilibili | X | 雪球 |
 |---|---|---|---|---|---|---|---|
@@ -1109,7 +1109,7 @@
 | 以岭药业 |  |  |  |  |  |  |  |
 | 姚记科技 |  |  |  |  |  |  |  |
 | 大连电瓷 |  |  |  |  |  |  |  |
-| 中公教育 | ✓ |  |  |  |  |  |  |
+| 中公教育 | [✓](https://www.douyin.com/video/7724044525089410314) | [✓](https://www.xiaohongshu.com/explore/6b315749000000000f029701) |  |  | [✓](https://www.bilibili.com/video/BV1vu2nzSETw/) | [✓](https://x.com/stockandcoding/status/2137337740404363327) | [✓](https://www.xueqiu.com/2479170034/422478959) |
 | 江苏国信 |  |  |  |  |  |  |  |
 | 捷顺科技 |  |  |  |  |  |  |  |
 | 东方精工 |  |  |  |  |  |  |  |
