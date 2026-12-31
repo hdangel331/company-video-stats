@@ -4,7 +4,7 @@
 
 以后每上传一条同步更新本表。
 
-已确认：抖音 903 · 小红书 31 · 视频号 34 · YouTube 272 · Bilibili 24 · X 21 · 雪球 20
+已确认：抖音 903 · 小红书 36 · 视频号 34 · YouTube 273 · Bilibili 29 · X 26 · 雪球 25
 
 | 公司 | 抖音 | 小红书 | 视频号 | YouTube | Bilibili | X | 雪球 |
 |---|---|---|---|---|---|---|---|
@@ -1090,7 +1090,7 @@
 | 西陇科学 | ✓ |  |  | [✓](https://youtu.be/fM5_Tsp1zhk) |  |  |  |
 | 双星新材 | ✓ |  |  |  |  |  |  |
 | 围海股份 |  |  |  |  |  |  |  |
-| 奥拓电子 | ✓ |  | ✓ | [✓](https://youtu.be/_kReqQeEVsA) |  |  |  |
+| 奥拓电子 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b35ca4a0000000004019d96) | ✓ | [✓](https://youtu.be/_kReqQeEVsA) | [✓](https://www.bilibili.com/video/BV1pg2QznEUA) | [✓](https://x.com/stockandcoding/status/2138476021024432532) | [✓](https://www.xueqiu.com/2479170034/422971035) |
 | 史丹利 |  |  |  |  |  |  |  |
 | 瑞康医药 | ✓ |  |  |  |  |  |  |
 | 万安科技 |  |  |  |  |  |  |  |
@@ -1121,7 +1121,7 @@
 | 露笑科技 | ✓ |  |  |  |  |  |  |
 | *ST瑞和 |  |  |  |  |  |  |  |
 | 皓宸医疗 |  |  |  |  |  |  |  |
-| 亚玛顿 | ✓ |  | ✓ | [✓](https://youtu.be/PtmFvzmwtnc) |  |  |  |
+| 亚玛顿 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b35c7e3000000001203ca15) | ✓ | [✓](https://youtu.be/PtmFvzmwtnc) | [✓](https://www.bilibili.com/video/BV1gR2DzhErD) | [✓](https://x.com/stockandcoding/status/2138473458124423406) | [✓](https://www.xueqiu.com/2479170034/422968785) |
 | 完美世界 |  |  |  |  |  |  |  |
 | 光启技术 |  |  |  |  |  |  |  |
 | 金达威 |  |  |  |  |  |  |  |
@@ -1839,7 +1839,7 @@
 | 安控科技 |  |  |  |  |  |  |  |
 | 汇中股份 |  |  |  |  |  |  |  |
 | 扬杰科技 |  |  |  |  |  |  |  |
-| 中铁装配 | [✓](https://www.douyin.com/video/7725148357324213545) | [✓](https://www.xiaohongshu.com/explore/6b3540cd000000000f0292a6) | ✓ |  | [✓](https://www.bilibili.com/video/BV1wf2yzeEQY) | [✓](https://x.com/stockandcoding/status/2138424913102819544) | [✓](https://www.xueqiu.com/2479170034/422929742) |
+| 中铁装配 | [✓](https://www.douyin.com/video/7725148357324213545) | [✓](https://www.xiaohongshu.com/explore/6b3540cd000000000f0292a6) | ✓ | [✓](https://youtu.be/9vHk2Ok-K3A) | [✓](https://www.bilibili.com/video/BV1wf2yzeEQY) | [✓](https://x.com/stockandcoding/status/2138424913102819544) | [✓](https://www.xueqiu.com/2479170034/422929742) |
 | 鹏翎股份 |  |  |  |  |  |  |  |
 | 易事特 |  |  |  |  |  |  |  |
 | 赢时胜 | ✓ |  |  |  |  |  |  |
@@ -2486,7 +2486,7 @@
 | 超越科技 |  |  |  |  |  |  |  |
 | 雷电微力 |  |  |  |  |  |  |  |
 | 信濠光电 |  |  |  |  |  |  |  |
-| 果麦文化 | ✓ |  | ✓ | [✓](https://youtu.be/r34V-e3MOmI) |  |  |  |
+| 果麦文化 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b35c0a3000000000a03f52e) | ✓ | [✓](https://youtu.be/r34V-e3MOmI) | [✓](https://www.bilibili.com/video/BV14L2UzJEdE) | [✓](https://x.com/stockandcoding/status/2138465691087077452) | [✓](https://www.xueqiu.com/2479170034/422960016) |
 | 远信工业 |  |  |  |  |  |  |  |
 | 张小泉 |  |  |  |  |  |  |  |
 | 森赫股份 |  |  |  |  |  |  |  |
@@ -3019,7 +3019,7 @@
 | 中青旅 |  |  |  |  |  |  |  |
 | 兴发集团 |  |  |  |  |  |  |  |
 | 金发科技 |  |  |  |  |  |  |  |
-| 长春一东 | ✓ |  | ✓ | [✓](https://youtu.be/4rsS76TnY-U) |  |  |  |
+| 长春一东 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b35c32c000000000f0296d2) | ✓ | [✓](https://youtu.be/4rsS76TnY-U) | [✓](https://www.bilibili.com/video/BV1xw2QzdEUn) | [✓](https://x.com/stockandcoding/status/2138468523181830633) | [✓](https://www.xueqiu.com/2479170034/422962767) |
 | 廊坊发展 |  |  |  |  |  |  |  |
 | 中国船舶 | ✓ |  |  |  |  |  |  |
 | 航天机电 |  |  |  |  |  |  |  |
@@ -4540,7 +4540,7 @@
 | 派克新材 |  |  |  |  |  |  |  |
 | 上海沿浦 |  |  |  |  |  |  |  |
 | 嵘泰股份 | ✓ |  |  |  |  |  |  |
-| 丽人丽妆 | ✓ |  | ✓ | [✓](https://youtu.be/q8-3u6EsaUw) |  |  |  |
+| 丽人丽妆 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b35c53a000000001203f9f9) | ✓ | [✓](https://youtu.be/q8-3u6EsaUw) | [✓](https://www.bilibili.com/video/BV1Q92DzwE3J) | [✓](https://x.com/stockandcoding/status/2138470639224914036) | [✓](https://www.xueqiu.com/2479170034/422965823) |
 | 盛泰集团 |  |  |  |  |  |  |  |
 | 西上海 |  |  |  |  |  |  |  |
 | 西大门 |  |  |  |  |  |  |  |
