@@ -4,7 +4,7 @@
 
 以后每上传一条同步更新本表。
 
-已确认：抖音 903 · 小红书 36 · 视频号 34 · YouTube 273 · Bilibili 29 · X 26 · 雪球 25
+已确认：抖音 913 · 小红书 55 · 视频号 53 · YouTube 302 · Bilibili 48 · X 45 · 雪球 44
 
 | 公司 | 抖音 | 小红书 | 视频号 | YouTube | Bilibili | X | 雪球 |
 |---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | 中国宝安 |  |  |  |  |  |  |  |
 | *ST美丽 |  |  |  |  |  |  |  |
 | 深物业A | ✓ |  |  | [✓](https://youtu.be/ISGYRwvwgWU) |  |  |  |
-| 南玻Ａ |  |  |  |  |  |  |  |
+| 南玻Ａ | ✓ |  |  | [✓](https://youtu.be/wtFnEsX3PeE) |  |  |  |
 | 沙河股份 |  |  |  |  |  |  |  |
 | 深中华A | ✓ |  |  |  |  |  |  |
 | 深粮控股 |  |  |  |  |  |  |  |
@@ -222,7 +222,7 @@
 | 宝新能源 |  |  |  |  |  |  |  |
 | 亚太实业 |  |  |  |  |  |  |  |
 | 惠天热电 | ✓ |  |  | [✓](https://youtu.be/KQl41dQe_rI) |  |  |  |
-| 滨海能源 |  |  |  |  |  |  |  |
+| 滨海能源 | ✓ |  |  | [✓](https://youtu.be/eRcXRrw05qs) |  |  |  |
 | 炼石航空 |  |  |  |  |  |  |  |
 | 沈阳化工 |  |  |  |  |  |  |  |
 | 模塑科技 |  |  |  |  |  |  |  |
@@ -381,7 +381,7 @@
 | 四川双马 |  |  |  |  |  |  |  |
 | 华西股份 |  |  |  |  |  |  |  |
 | 冀中能源 |  |  |  |  |  |  |  |
-| 紫光股份 | ✓ |  |  | ✓ |  |  |  |
+| 紫光股份 | [✓](https://www.douyin.com/video/7725911385212767498) | [✓](https://www.xiaohongshu.com/explore/6b37f45c00000000040189fe) | ✓ | ✓ | [✓](https://www.bilibili.com/video/BV1wC2izkEWx/) | [✓](https://x.com/stockandcoding/status/2139149677337461156) | [✓](https://www.xueqiu.com/2479170034/423126690) |
 | 南天信息 |  |  |  |  |  |  |  |
 | 新乡化纤 |  |  |  |  |  |  |  |
 | 重药控股 |  |  |  |  |  |  |  |
@@ -583,7 +583,7 @@
 | 华孚时尚 |  |  |  |  |  |  |  |
 | 兔宝宝 |  |  |  |  |  |  |  |
 | 美年健康 |  |  |  |  |  |  |  |
-| 国光电器 | ✓ |  |  |  |  |  |  |
+| 国光电器 | ✓ | [✓](https://www.xiaohongshu.com/explore/6a5ae2e4000000001102e705) | ✓ | [✓](https://youtu.be/p18I-UVbIIM) | [✓](https://www.bilibili.com/video/BV1M1KF6PE1V) | [✓](https://x.com/stockandcoding/status/2139257580186988843) | [✓](https://www.xueqiu.com/2479170034/423145320) |
 | 国机精工 | ✓ |  |  | [✓](https://youtu.be/beDFF-ZJYxY) |  |  |  |
 | 宝鹰股份 |  |  |  |  |  |  |  |
 | 宁波华翔 |  |  |  |  |  |  |  |
@@ -763,7 +763,7 @@
 | 启明信息 |  |  |  |  |  |  |  |
 | 塔牌集团 |  |  |  |  |  |  |  |
 | 民和股份 |  |  |  |  |  |  |  |
-| 安妮股份 | ✓ |  |  |  |  |  |  |
+| 安妮股份 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b389e8b000000000f02baae) | ✓ | [✓](https://youtu.be/pLvp9tnA0qk) | [✓](https://www.bilibili.com/video/BV1VkmuzpE28) | [✓](https://x.com/stockandcoding/status/2139261512799994260) | [✓](https://www.xueqiu.com/2479170034/423145436) |
 | 大华股份 |  |  |  |  |  |  |  |
 | 恒邦股份 |  |  |  |  |  |  |  |
 | 天威视讯 |  |  |  |  |  |  |  |
@@ -885,7 +885,7 @@
 | 隆基机械 |  |  |  |  |  |  |  |
 | 中恒电气 |  |  |  |  |  |  |  |
 | 永安药业 |  |  |  |  |  |  |  |
-| 融发核电 |  |  |  |  |  |  |  |
+| 融发核电 | ✓ |  |  | [✓](https://youtu.be/-nx431KzpBE) |  |  |  |
 | 康力电梯 |  |  |  |  |  |  |  |
 | 太极股份 |  |  |  |  |  |  |  |
 | 卓翼科技 |  |  |  |  |  |  |  |
@@ -1187,7 +1187,7 @@
 | ST远智 |  |  |  |  |  |  |  |
 | 美亚光电 |  |  |  |  |  |  |  |
 | *ST冀凯 |  |  |  |  |  |  |  |
-| 远程股份 | ✓ |  |  |  |  |  |  |
+| 远程股份 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b3753e70000000013007118) | ✓ | [✓](https://youtu.be/1U2zbbgGASo) | [✓](https://www.bilibili.com/video/BV1j32ezdEAa/) | [✓](https://x.com/stockandcoding/status/2138898744246677729) | [✓](https://xueqiu.com/2479170034/423102096) |
 | 双成药业 |  |  |  |  |  |  |  |
 | *ST顾地 |  |  |  |  |  |  |  |
 | 煌上煌 |  |  |  |  |  |  |  |
@@ -1263,7 +1263,7 @@
 | 三夫户外 |  |  |  |  |  |  |  |
 | 可立克 |  |  |  |  |  |  |  |
 | 凯龙股份 |  |  |  |  |  |  |  |
-| 万里石 |  |  |  |  |  |  |  |
+| 万里石 | ✓ |  |  | [✓](https://youtu.be/EYnCpqeRg68) |  |  |  |
 | 银宝山新 | ✓ |  |  |  |  |  |  |
 | 华源控股 | ✓ |  |  |  |  |  |  |
 | 鹭燕医药 |  |  |  |  |  |  |  |
@@ -1343,7 +1343,7 @@
 | 金溢科技 |  |  |  |  |  |  |  |
 | 香山股份 |  |  |  |  |  |  |  |
 | 伟隆股份 |  |  |  |  |  |  |  |
-| 天圣制药 | ✓ |  |  |  |  |  |  |
+| 天圣制药 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b37e24e000000001203e671) | ✓ | [✓](https://youtu.be/Y-lZjBsKXlA) | [✓](https://www.bilibili.com/video/BV1CH2qz1En6/) | [✓](https://x.com/stockandcoding/status/2139057521403064819) | [✓](https://www.xueqiu.com/2479170034/423123690) |
 | 新天药业 |  |  |  |  |  |  |  |
 | 安奈儿 |  |  |  |  |  |  |  |
 | 三利谱 | ✓ |  |  |  |  |  |  |
@@ -1447,7 +1447,7 @@
 | 森麒麟 |  |  |  |  |  |  |  |
 | 北摩高科 |  |  |  |  |  |  |  |
 | 宇新股份 |  |  |  |  |  |  |  |
-| 京北方 | ✓ |  |  |  |  |  |  |
+| 京北方 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b375bc5000000000f02ab35) | ✓ | [✓](https://youtu.be/xvNuy5YZRbw) | [✓](https://www.bilibili.com/video/BV1aJ2eznEHc/) | [✓](https://x.com/stockandcoding/status/2138918200255664609) | [✓](https://xueqiu.com/2479170034/423104786) |
 | 豪美新材 | ✓ |  |  |  |  |  |  |
 | 中天精装 |  |  |  |  |  |  |  |
 | 盛视科技 | ✓ |  |  | [✓](https://youtu.be/xXg0OOTrjPI) |  |  |  |
@@ -1495,7 +1495,7 @@
 | 泰坦股份 | ✓ |  |  |  |  |  |  |
 | 三和管桩 |  |  |  |  |  |  |  |
 | 鑫铂股份 |  |  |  |  |  |  |  |
-| 顺控发展 | ✓ |  |  |  |  |  |  |
+| 顺控发展 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b37e376000000001203e8fa) | ✓ | [✓](https://youtu.be/Yizr7bIH8CQ) | [✓](https://www.bilibili.com/video/BV1ks2qzCEda/) | [✓](https://x.com/stockandcoding/status/2139059676939739517) | [✓](https://www.xueqiu.com/2479170034/423123797) |
 | 楚天龙 |  |  |  |  |  |  |  |
 | 真爱美家 | ✓ |  |  |  |  |  |  |
 | 中农联合 |  |  |  |  |  |  |  |
@@ -1783,7 +1783,7 @@
 | 云意电气 |  |  |  |  |  |  |  |
 | 裕兴股份 |  |  |  |  |  |  |  |
 | 远方信息 |  |  |  |  |  |  |  |
-| 慈星股份 | ✓ |  |  |  |  |  |  |
+| 慈星股份 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b3756ea000000000a03c16b) | ✓ | [✓](https://youtu.be/mb9zSU_NQT8) | [✓](https://www.bilibili.com/video/BV1BM2ezZEA1/) | [✓](https://x.com/stockandcoding/status/2138914075216433647) | [✓](https://xueqiu.com/2479170034/423104554) |
 | 中际旭创 |  |  |  |  |  |  |  |
 | 宜通世纪 |  |  |  |  |  |  |  |
 | 任子行 |  |  |  |  |  |  |  |
@@ -1926,7 +1926,7 @@
 | ST华铭 |  |  |  |  |  |  |  |
 | 迈克生物 |  |  |  |  |  |  |  |
 | 星徽股份 |  |  |  |  |  |  |  |
-| 高伟达 | ✓ |  |  |  |  |  |  |
+| 高伟达 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b37e3b4000000001300405d) | ✓ | [✓](https://youtu.be/dPt0jTpU44E) | [✓](https://www.bilibili.com/video/BV1ks2qzCE9t/) | [✓](https://x.com/stockandcoding/status/2139060161688027233) | [✓](https://www.xueqiu.com/2479170034/423123802) |
 | 赛摩智能 |  |  |  |  |  |  |  |
 | 迅游科技 |  |  |  |  |  |  |  |
 | 四方精创 | ✓ |  |  |  |  |  |  |
@@ -1978,7 +1978,7 @@
 | 三德科技 |  |  |  |  |  |  |  |
 | 久之洋 |  |  |  |  |  |  |  |
 | 海波重科 |  |  |  |  |  |  |  |
-| 新迅达 | ✓ |  |  |  |  |  |  |
+| 新迅达 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b37e295000000000e0037c5) | ✓ | [✓](https://youtu.be/e_hOXoZPCGk) | [✓](https://www.bilibili.com/video/BV1r42qzGE6f/) | [✓](https://x.com/stockandcoding/status/2139058111277338831) | [✓](https://www.xueqiu.com/2479170034/423123711) |
 | 新光药业 |  |  |  |  |  |  |  |
 | 科大国创 |  |  |  |  |  |  |  |
 | 爱司凯 |  |  |  |  |  |  |  |
@@ -2363,7 +2363,7 @@
 | 南山智尚 |  |  |  |  |  |  |  |
 | 中伟新材 |  |  |  |  |  |  |  |
 | 润阳科技 |  |  |  |  |  |  |  |
-| 南凌科技 | ✓ |  |  |  |  |  |  |
+| 南凌科技 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b37e339000000000e003935) | ✓ | [✓](https://youtu.be/wXINGaYBBj4) | [✓](https://www.bilibili.com/video/BV1r42qzGEo5/) | [✓](https://x.com/stockandcoding/status/2139059265688285313) | [✓](https://www.xueqiu.com/2479170034/423123758) |
 | 天秦装备 |  |  |  |  |  |  |  |
 | 研奥股份 |  |  |  |  |  |  |  |
 | 法本信息 |  |  |  |  |  |  |  |
@@ -2576,7 +2576,7 @@
 | 华塑科技 |  |  |  |  |  |  |  |
 | 德石股份 |  |  |  |  |  |  |  |
 | 三维天地 |  |  |  |  |  |  |  |
-| 翔楼新材 |  |  |  |  |  |  |  |
+| 翔楼新材 | ✓ |  |  | [✓](https://youtu.be/hV3PS-VQ8QM) |  |  |  |
 | 唯万密封 |  |  |  |  |  |  |  |
 | 国能日新 | ✓ |  |  |  |  |  |  |
 | 宏德股份 |  |  |  |  |  |  |  |
@@ -3034,7 +3034,7 @@
 | 天坛生物 |  |  |  |  |  |  |  |
 | 香江控股 | ✓ |  |  |  |  |  |  |
 | 中闽能源 |  |  |  |  |  |  |  |
-| 宁科生物 |  |  |  |  |  |  |  |
+| 宁科生物 | ✓ |  |  | [✓](https://youtu.be/kmdwJTPTRfA) |  |  |  |
 | 福田汽车 | ✓ |  |  |  |  |  |  |
 | 联美控股 |  |  |  |  |  |  |  |
 | 武汉控股 |  |  |  |  |  |  |  |
@@ -3213,7 +3213,7 @@
 | 海澜之家 |  |  |  |  |  |  |  |
 | 抚顺特钢 |  |  |  |  |  |  |  |
 | 红豆股份 | ✓ |  |  |  |  |  |  |
-| 大有能源 | ✓ |  |  |  |  |  |  |
+| 大有能源 | ✓ | [✓](https://www.xiaohongshu.com/explore/6a5e4569000000001003ea6d) | ✓ | [✓](https://youtu.be/LUbbwDoBuoc) | [✓](https://www.bilibili.com/video/BV1C7Ks6bERB/) | [✓](https://x.com/stockandcoding/status/2138918785956602160) | [✓](https://xueqiu.com/2479170034/423104894) |
 | 动力源 |  |  |  |  |  |  |  |
 | 国电南瑞 |  |  |  |  |  |  |  |
 | 安泰集团 | ✓ | ✓ | ✓ | [✓](https://youtu.be/2lMK3v6dvec) | [✓](https://www.bilibili.com/video/BV1fc2CzWEZV) | [✓](https://x.com/stockandcoding/status/2138133467330404770) | [✓](https://www.xueqiu.com/2479170034/422819207) |
@@ -3330,7 +3330,7 @@
 | ST中珠 |  |  |  |  |  |  |  |
 | 安阳钢铁 |  |  |  |  |  |  |  |
 | 恒生电子 | ✓ |  |  |  |  |  |  |
-| 信雅达 |  |  |  |  |  |  |  |
+| 信雅达 | ✓ |  |  | [✓](https://youtu.be/FVqON7s0zj8) |  |  |  |
 | 康恩贝 |  |  |  |  |  |  |  |
 | 惠泉啤酒 |  |  |  |  |  |  |  |
 | 淮河能源 |  |  |  |  |  |  |  |
@@ -3499,7 +3499,7 @@
 | 西藏城投 |  |  |  |  |  |  |  |
 | 汉商集团 |  |  |  |  |  |  |  |
 | 南京熊猫 |  |  |  |  |  |  |  |
-| 东方通信 | ✓ |  |  |  |  |  |  |
+| 东方通信 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b374e8a000000001300503f) | ✓ | [✓](https://youtu.be/bJWHIi2Wq90) | [✓](https://www.bilibili.com/video/BV1cy2ezPENj/) | [✓](https://x.com/stockandcoding/status/2138893294348513418) | [✓](https://xueqiu.com/2479170034/423101263) |
 | 新潮能源 |  |  |  |  |  |  |  |
 | 友好集团 | ✓ |  |  |  |  |  |  |
 | 水井坊 |  |  |  |  |  |  |  |
@@ -3751,7 +3751,7 @@
 | 农业银行 |  |  |  |  |  |  |  |
 | 青岛港 |  |  |  |  |  |  |  |
 | 骆驼股份 |  |  |  |  |  |  |  |
-| 中国平安 |  |  |  |  |  |  |  |
+| 中国平安 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b38a067000000000c00f489) | ✓ | [✓](https://youtu.be/7Mcv9cMlKJA) | [✓](https://www.bilibili.com/video/BV1SMmuzyEzy) | [✓](https://x.com/stockandcoding/status/2139263075291472294) | [✓](https://www.xueqiu.com/2479170034/423145637) |
 | 中国人保 |  |  |  |  |  |  |  |
 | 秦港股份 |  |  |  |  |  |  |  |
 | 交通银行 |  |  |  |  |  |  |  |
@@ -3921,7 +3921,7 @@
 | 如通股份 |  |  |  |  |  |  |  |
 | 凯众股份 | ✓ |  |  | [✓](https://youtu.be/QLBT5tHVVks) |  |  |  |
 | 华立股份 | ✓ |  |  |  |  |  |  |
-| 泛微网络 | ✓ |  |  |  |  |  |  |
+| 泛微网络 | ✓ |  |  | [✓](https://youtu.be/F5EmNHB4Jcs) |  |  |  |
 | 新坐标 | ✓ |  |  | [✓](https://youtu.be/76FAJvoIw-Q) |  |  |  |
 | 美思德 |  |  |  |  |  |  |  |
 | 华脉科技 |  |  |  |  |  |  |  |
@@ -3993,7 +3993,7 @@
 | 浙江荣泰 |  |  |  |  |  |  |  |
 | 肯特催化 |  |  |  |  |  |  |  |
 | 华培动力 |  |  |  |  |  |  |  |
-| 合富中国 | ✓ |  |  |  |  |  |  |
+| 合富中国 | ✓ | [✓](https://www.xiaohongshu.com/explore/6a780f5c0000000025014657) | ✓ | [✓](https://youtu.be/zoS1uWptpZ4) | [✓](https://www.bilibili.com/video/BV1BVu26pEaN) | [✓](https://x.com/stockandcoding/status/2139256704953163996) | [✓](https://www.xueqiu.com/2479170034/423145194) |
 | 翠微股份 |  |  |  |  |  |  |  |
 | 江南新材 |  |  |  |  |  |  |  |
 | 常青科技 |  |  |  |  |  |  |  |
@@ -4267,7 +4267,7 @@
 | 汇金通 |  |  |  |  |  |  |  |
 | 三星新材 | ✓ |  |  |  |  |  |  |
 | 荣泰健康 |  |  |  |  |  |  |  |
-| 艾艾精工 | ✓ |  |  |  |  |  |  |
+| 艾艾精工 | ✓ | [✓](https://www.xiaohongshu.com/explore/6a5c780e000000000f01d9cf) | ✓ | [✓](https://youtu.be/66hkJxVlxF8) | [✓](https://www.bilibili.com/video/BV1DtKq6gEtR) | [✓](https://x.com/stockandcoding/status/2139262308887199745) | [✓](https://www.xueqiu.com/2479170034/423145531) |
 | 捷昌驱动 | ✓ |  |  |  |  |  |  |
 | 苏利股份 |  |  |  |  |  |  |  |
 | 金麒麟 | ✓ |  |  | [✓](https://youtu.be/tvn3tSPEOcM) |  |  |  |
@@ -4275,7 +4275,7 @@
 | 高能时代 |  |  |  |  |  |  |  |
 | 口子窖 |  |  |  |  |  |  |  |
 | 康辰药业 | ✓ |  |  | [✓](https://youtu.be/pUHHUeO7kOo) |  |  |  |
-| 东尼电子 |  |  |  |  |  |  |  |
+| 东尼电子 | ✓ |  |  | [✓](https://youtu.be/c-WBOrflXHE) |  |  |  |
 | 伯特利 |  |  |  |  |  |  |  |
 | 引力传媒 | ✓ |  |  | [✓](https://youtu.be/-FjEn0KMyPc) |  |  |  |
 | 广信股份 |  |  |  |  |  |  |  |
@@ -4334,7 +4334,7 @@
 | 大胜达 | ✓ |  |  |  |  |  |  |
 | 石英股份 |  |  |  |  |  |  |  |
 | 皖天然气 |  |  |  |  |  |  |  |
-| 至纯科技 | ✓ |  |  |  |  |  |  |
+| 至纯科技 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b37e2f90000000013007ecd) | ✓ | [✓](https://youtu.be/wBkZKPGa6J8) | [✓](https://www.bilibili.com/video/BV133gY63EBS) | [✓](https://x.com/stockandcoding/status/2139058630364467594) | [✓](https://www.xueqiu.com/2479170034/423123734) |
 | 江苏新能 |  |  |  |  |  |  |  |
 | 安记食品 | ✓ |  |  | [✓](https://youtu.be/Ti1jF1j69MI) |  |  |  |
 | 有友食品 |  |  |  |  |  |  |  |
@@ -4375,7 +4375,7 @@
 | 常青股份 |  |  |  |  |  |  |  |
 | 沃格光电 | ✓ |  |  |  |  |  |  |
 | 永安行 |  |  |  |  |  |  |  |
-| 来伊份 | ✓ |  |  |  |  |  |  |
+| 来伊份 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b375963000000001b0296f9) | ✓ | [✓](https://youtu.be/oJ-5TqcWlxU) | [✓](https://www.bilibili.com/video/BV1Mb2ez5ETZ/) | [✓](https://x.com/stockandcoding/status/2138917654618689882) | [✓](https://xueqiu.com/2479170034/423104676) |
 | ST国晟 |  |  |  |  |  |  |  |
 | 威龙股份 |  |  |  |  |  |  |  |
 | 科博达 |  |  |  |  |  |  |  |
@@ -4451,7 +4451,7 @@
 | 牧高笛 |  |  |  |  |  |  |  |
 | 建发合诚 |  |  |  |  |  |  |  |
 | 佳力图 | ✓ |  |  |  |  |  |  |
-| 国茂股份 |  |  |  |  |  |  |  |
+| 国茂股份 | ✓ |  |  | [✓](https://youtu.be/TznP3dIFjms) |  |  |  |
 | 苏博特 |  |  |  |  |  |  |  |
 | 合力科技 |  |  |  |  |  |  |  |
 | 金桥信息 |  |  |  |  |  |  |  |
@@ -4504,7 +4504,7 @@
 | 威奥股份 |  |  |  |  |  |  |  |
 | 众望布艺 |  |  |  |  |  |  |  |
 | 合兴股份 |  |  |  |  |  |  |  |
-| 山东玻纤 | ✓ |  |  |  |  |  |  |
+| 山东玻纤 | ✓ |  |  | [✓](https://youtu.be/UFRvH_YX12k) |  |  |  |
 | 五洲特纸 |  |  |  |  |  |  |  |
 | 长鸿高科 |  |  |  |  |  |  |  |
 | 豪悦护理 | ✓ |  |  |  |  |  |  |
@@ -4810,7 +4810,7 @@
 | 前沿生物 |  |  |  |  |  |  |  |
 | 成都先导 |  |  |  |  |  |  |  |
 | 晶科能源 |  |  |  |  |  |  |  |
-| 亚信集团 | ✓ |  |  |  |  |  |  |
+| 亚信集团 | ✓ | [✓](https://www.xiaohongshu.com/explore/6b389b6e0000000013006112) | ✓ | [✓](https://youtu.be/p0q1Q0eZWwM) | [✓](https://www.bilibili.com/video/BV18Smuz2E5P) | [✓](https://x.com/stockandcoding/status/2139251343584117077) | [✓](https://www.xueqiu.com/2479170034/423144410) |
 | 威腾电气 |  |  |  |  |  |  |  |
 | 品高股份 |  |  |  |  |  |  |  |
 | 开普云 |  |  |  |  |  |  |  |
